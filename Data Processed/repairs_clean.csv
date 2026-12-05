@@ -870,7 +870,6 @@ PILOT-CA WET FOR B DRY PM - HD
 2024-08-13,2024-08,8,SPOT-Truck 0267,0267,Driver 420,Freightliner,Fluids,False,COOLANT RED,coolant red,11,2,1,438972,357194,2024-08-13,2024-08-19,17.17,0.0,17.17,False,False,,0
 2024-09-09,2024-09,9,SPOT-Truck 0157,0157,Driver 495,Peterbilt,Sensors & Electrical,False,"ABS light diagnose
 ",abs light diagnose,18,3,2,496090,382637,2024-09-03,2024-09-09,80.85,0.0,80.85,False,False,,0
-2024-07-02,2024-07,7,SPOT-Truck 0076,0076,Driver 49,Freightliner,PM,False,"P.M. (SEPARATOR - FUEL WATERLINE - FUEL SEPARATOELEMENT - FUEL FILTER, PRIMARYSEPARATOR - FUEL WATERSEPARATOR - FUEL WATERFUEL PUMP)","p.m. (separator - fuel waterline - fuel separatoelement - fuel filter, primaryseparator - fuel waterseparator - fuel waterfuel pump)",132,15,2,491277,375860,2024-07-02,2024-07-08,436.65,0.0,436.65,False,False,,0
 2024-09-10,2024-09,9,SPOT-Truck 0172,0172,Driver 450,Freightliner,Mudflap,False,"Mudlflap
 ",mudflap,7,1,1,110814,66864,2024-09-10,2024-09-16,35.0,0.0,35.0,False,False,,0
 2024-10-14,2024-10,10,SPOT-Truck 0060,0060,Driver 37,Peterbilt,Diagnostics,False,"Diagnose check, cruise control fixed, code clear
@@ -1175,7 +1174,7 @@ Removed original fridge + installed new fridge + 2x straps",replaced 2x injector
 2024-09-23,2024-09,9,SPOT-Truck 0060,0060,Driver 37,Peterbilt,Radiator,False,"Truck repairs(RADIATOR 312874,  RADIATOR REPLACEMENT - SRT LABOR)","truck repairs(radiator 312874, radiator replacement - srt labor)",64,8,1,265906,159578,2024-09-17,2024-09-23,4126.41,0.0,4126.41,True,False,,1
 2024-09-19,2024-09,9,SPOT-Truck 0179,0179,Driver 137,Freightliner,Tires,False,"TRUCK FRONT TIRE BALANCE, TRUCK FRONT TIRE CHANGE, JK-TYRE JUL2 295/75R22.5 14PLY, CHECKED ALL TIRE PRESSURES AND ADDED AIR TO ALL TIRES","truck front tire balance, truck front tire change, jk-tyre jul2 295/75r22.5 14ply, checked all tire pressures and added air to all tires",136,25,1,225278,116642,2024-09-17,2024-09-23,475.3,0.0,475.3,False,False,,0
 2024-09-23,2024-09,9,SPOT-Truck 0223,0223,Driver 183,Kenworth,Tires,False,Tire replacement and DOT Annual,tire replacement and dot annual,31,5,1,313025,212817,2024-09-17,2024-09-23,601.79,0.0,601.79,False,False,,0
-2024-10-28,2024-10,10,SPOT-Truck 0278,0278,Driver 323,Volvo,Air Line,False,"Red airline replaced
+2024-10-28,2024-10,10,SPOT-Truck 0278,0278,Driver 323,Volvo,Air System,False,"Red airline replaced
 ",red airline replaced,20,3,1,69692,29652,2024-10-22,2024-10-28,122.64,0.0,122.64,False,False,,0
 2024-11-02,2024-11,11,SPOT-Truck 0112,0112,Driver 445,Peterbilt,Sensors & Electrical,False,"Headlight bulb fix
 ",headlight bulb fix,18,3,1,258131,181788,2024-10-29,2024-11-04,90.71,0.0,90.71,False,False,,0
@@ -1227,7 +1226,7 @@ Removed original fridge + installed new fridge + 2x straps",replaced 2x injector
 ",mudflap bracket welded,22,3,1,326938,233948,2024-10-01,2024-10-07,323.86,0.0,323.86,False,False,,0
 2024-10-05,2024-10,10,SPOT-Truck 0243,0243,Driver 384,Freightliner,Air System,True,"AIR DRIER CART. 4329012482 SS1
 ",air drier cart. 4329012482 ss1,30,5,1,326938,233948,2024-10-01,2024-10-07,150.88,150.0,0.88,False,False,,0
-2024-10-31,2024-10,10,SPOT-Truck 0396,0396,Driver 616,Kenworth,Air Line,False,"Airlines
+2024-10-31,2024-10,10,SPOT-Truck 0396,0396,Driver 616,Kenworth,Air System,False,"Airlines
 ",airlines,8,1,1,167580,88370,2024-10-29,2024-11-04,171.69,0.0,171.69,False,False,,0
 2024-10-08,2024-10,10,SPOT-Truck 0063,0063,Driver 535,Peterbilt,Brakes,False,"SECURED TRAILER HOSE, REPLACED REAR AXLE RIGHT SIDE TIRE, REPLACED TC GLADHAND SEALS, REPLACED WINDSHIELD WIPERS, 22INCH SUMMER WIPER BLADE, REPLACED MIDDLE AXLE RIGHT SIDE SHOCK, PETRO-CANADA DURON SHP 10W30 SYNTHETIC BLEND HEAVY DUTY DIESEL ENGINE OIL, CHECKED ALL TIRE PRESSURES AND ADDED AIR TO ALL TIRES, REPLACED 4 - BRAKE SHOES AND DRUMS, TRUCK BRAKE ADJUSTMENT, WINTERIZE, PETERBILT AIR DRYER CARTRIDGE, TESTED BATTERIES","secured trailer hose, replaced rear axle right side tire, replaced tc gladhand seals, replaced windshield wipers, 22inch summer wiper blade, replaced middle axle right side shock, petro-canada duron shp 10w30 synthetic blend heavy duty diesel engine oil, checked all tire pressures and added air to all tires, replaced 4 - brake shoes and drums, truck brake adjustment, winterize, peterbilt air dryer cartridge, tested batteries",428,64,7,466027,374553,2024-10-08,2024-10-14,1660.96,0.0,1660.96,False,False,,1
 2024-10-22,2024-10,10,SPOT-Truck 0121,0121,Driver 640,Freightliner,PM,False,"PM
@@ -1670,7 +1669,7 @@ ADJUSTED TRAILER HOSES","winterize, computer diagnostics, dpf cleaning, conspicu
 2024-12-06,2024-12,12,SPOT-Truck 0044,0044,Driver 80,Kenworth,Brakes,False,"Mobile service brake chamber
 ",mobile service brake chamber,28,4,2,102999,52885,2024-12-03,2024-12-09,874.17,0.0,874.17,False,False,,1
 2024-12-06,2024-12,12,SPOT-Truck 0182,0182,Driver 662,Volvo,PM,False,"PM fuel filter change
-",pm fuel filter change,21,4,1,232139,177296,2024-12-03,2024-12-09,810.02,0.0,810.02,False,False,,0
+",pm fuel filter change,21,4,1,232139,177296,2024-12-03,2024-12-09,810.02,0.0,810.02,False,False,,1
 2024-12-07,2024-12,12,SPOT-Truck 0278,0278,Driver 509,Volvo,Diagnostics,False,"Computer hookup diagnostic
 ",computer hookup diagnostic,26,3,1,69692,37260,2024-12-03,2024-12-09,215.3,0.0,215.3,False,False,,0
 2024-12-07,2024-12,12,SPOT-Truck 0014,0014,Driver 63,Kenworth,PM,False,"PM Service
@@ -1768,7 +1767,7 @@ BLACK cord
 RED cord
 WASHER
 installed power inverter for Kenworth, added fluids","inverter | black cord | red cord | washer | installed power inverter for kenworth, added fluids",95,13,2,127414,61488,2025-01-07,2025-01-13,600.99,0.0,600.99,False,False,,0
-2024-12-11,2024-12,12,SPOT-Truck 0077,0077,Driver 56,Freightliner,Mudflap,True,"quarter fender on L/s, Replace bumper corner","quarter fender on l/s, replace bumper corner",44,8,2,486581,451886,2024-12-10,2024-12-16,1835.59,586.24,1249.35,False,False,,1
+2024-12-11,2024-12,12,SPOT-Truck 0077,0077,Driver 56,Freightliner,Mudflap,True,"quarter fender on L/s, Replace bumper corner","quarter fender on l/s, replace bumper corner",44,8,2,486581,451886,2024-12-10,2024-12-16,1835.59,586.24,1249.35,True,False,,1
 2024-12-16,2024-12,12,SPOT-Truck 0050,0050,Driver 84,Peterbilt,Fluids,False,"Coolant
 ",coolant,7,1,1,522920,464144,2024-12-10,2024-12-16,8.47,0.0,8.47,False,False,,0
 2024-12-13,2024-12,12,SPOT-Truck 0232,0232,Driver 480,Freightliner,Tires,False,Replace 1 drive tire due to driving on low air,replace 1 drive tire due to driving on low air,46,10,1,274566,226413,2024-12-10,2024-12-16,1395.31,352.5,1042.81,False,False,,1
@@ -1910,7 +1909,6 @@ steer tires replaced balanced","starter relay | computer diagnostics (speed adju
 ",oil,3,1,1,77344,52017,2024-12-31,2025-01-06,332.9,0.0,332.9,False,False,,0
 2024-12-27,2024-12,12,SPOT-Truck 0042,0042,Driver 802,International,Tires,False,"drive tire, mudflaps replacement
 ","drive tire, mudflaps replacement",32,4,2,227254,173751,2024-12-24,2024-12-30,738.18,676.19,61.99,False,False,,0
-2024-12-29,2024-12,12,SPOT-Truck 0434,0434,Driver 778,Freightliner,Tires,False,"Blown tire, damaged inside tire","blown tire, damaged inside tire",31,5,1,69474,26841,2024-12-24,2024-12-30,1043.32,334.28,709.04,False,False,,1
 2025-01-02,2025-01,1,SPOT-Truck 0399,0399,Driver 805,Freightliner,Fluids,False,Oil and filter change,oil and filter change,21,4,2,350474,316556,2024-12-31,2025-01-06,141.98,0.0,141.98,False,False,,0
 2025-01-02,2025-01,1,SPOT-Truck 0064,0064,Driver 526,Freightliner,Fluids,False,"Coolant
 ",coolant,7,1,1,468969,438710,2024-12-31,2025-01-06,63.58,0.0,63.58,False,False,,0
@@ -1991,7 +1989,7 @@ REMOVED FAIRING RUBBERS",truck inspection | speed adjustment | checked all tire 
 2025-01-07,2025-01,1,SPOT-Truck 0053,0053,Driver 94,Volvo,Fluids,False,"Anti gel treatment
 ",anti gel treatment,18,3,1,53601,11045,2025-01-07,2025-01-13,30.0,0.0,30.0,False,False,,0
 2025-01-07,2025-01,1,SPOT-Truck 0404,0404,Driver 662,Kenworth,Radiator,False,Radiator and front end repair,radiator and front end repair,29,5,1,91390,64036,2025-01-07,2025-01-13,4320.08,0.0,4320.08,True,False,,1
-2025-01-02,2025-01,1,SPOT-Truck 0061,0061,Driver 690,Volvo,Air Line,False,Red airline replacement,red airline replacement,23,3,1,192494,134903,2024-12-31,2025-01-06,100.8,0.0,100.8,False,False,,0
+2025-01-02,2025-01,1,SPOT-Truck 0061,0061,Driver 690,Volvo,Air System,False,Red airline replacement,red airline replacement,23,3,1,192494,134903,2024-12-31,2025-01-06,100.8,0.0,100.8,False,False,,0
 2025-01-06,2025-01,1,SPOT-Truck 0055,0055,Driver 825,Peterbilt,PM,False,PM for truck 8658,pm for truck 8658,17,4,1,155985,118053,2025-01-03,2025-01-06,509.4,0.0,509.4,False,False,,0
 2025-01-08,2025-01,1,SPOT-Truck 0103,0103,Driver 828,Volvo,Tires,False,"2 steer tire replacement, truck alingment and PM service","2 steer tire replacement, truck alignment and pm service",56,9,3,243580,209695,2025-01-07,2025-01-13,2394.62,0.0,2394.62,True,False,,1
 2025-01-12,2025-01,1,SPOT-Truck 0112,0112,Driver 443,Peterbilt,Batteries,False,"Battery test
@@ -2425,7 +2423,7 @@ splash shield l + labor",angle bracket + labor | dot tape + labor | splash shiel
 2025-02-20,2025-02,2,SPOT-Truck 0148,0148,Driver 491,Freightliner,Fluids,False,Oil,oil,3,1,1,261732,242619,2025-02-18,2025-02-24,31.79,0.0,31.79,False,False,,0
 2025-04-04,2025-04,4,SPOT-Truck 0396,0396,Driver 943,Kenworth,PM,False,PM service,pm service,10,2,1,167580,152377,2025-04-01,2025-04-07,587.24,0.0,587.24,False,False,,0
 2025-02-23,2025-02,2,SPOT-Truck 0113,0113,Driver 945,Kenworth,Tires,False,Steer tire replaced,steer tire replaced,19,3,1,181927,146585,2025-02-18,2025-02-24,399.27,0.0,399.27,False,False,,0
-2025-02-21,2025-02,2,SPOT-Truck 0280,0280,Driver 833,Freightliner,Air Line,False,Replacement of all lines,replacement of all lines,24,4,1,29595,15876,2025-02-18,2025-02-24,327.52,0.0,327.52,False,False,,0
+2025-02-21,2025-02,2,SPOT-Truck 0280,0280,Driver 833,Freightliner,Air System,False,Replacement of all lines,replacement of all lines,24,4,1,29595,15876,2025-02-18,2025-02-24,327.52,0.0,327.52,False,False,,0
 2025-02-22,2025-02,2,SPOT-Truck 0275,0275,Driver 90,Freightliner,Roadside Repairs,False,"Roadservice, TA checked it out","roadservice, ta checked it out",30,5,1,120182,103554,2025-02-18,2025-02-24,240.25,0.0,240.25,False,False,,0
 2025-02-20,2025-02,2,SPOT-Truck 0353,0353,Driver 959,Freightliner,Windshield,True,Windshield wipers,windshield wipers,17,2,1,284311,250299,2025-02-18,2025-02-24,24.99,0.0,24.99,False,False,,0
 2025-02-19,2025-02,2,SPOT-Truck 0336,0336,Driver 675,Kenworth,PM,False,PM,pm,2,1,1,140389,117314,2025-02-18,2025-02-24,437.99,0.0,437.99,False,False,,0
@@ -2563,7 +2561,7 @@ repair change oring coolant leak","tire tornado steer | tire balancing | 3 axle 
 2025-02-26,2025-02,2,SPOT-Truck 0114,0114,Driver 221,Volvo,PM,True,CHANGED OUT FILTERS AND TEST DROVE,changed out filters and test drove,34,6,1,137209,104583,2025-02-25,2025-03-03,677.83,0.0,677.83,False,False,,0
 2025-02-28,2025-02,2,SPOT-Truck 0134,0134,Driver 989,Peterbilt,Air System,True,"airbag, brake pressure valve replaced","airbag, brake pressure valve replaced",37,5,2,532438,522727,2025-02-25,2025-03-03,7949.44,0.0,7949.44,True,True,description too small for amount,1
 2025-02-28,2025-02,2,SPOT-Truck 0005,0005,Driver 880,Freightliner,Tires,False,Steer tire replaced as well as drive tire. Steer balancing,steer tire replaced as well as drive tire. steer balancing,58,10,1,598226,568907,2025-02-25,2025-03-03,1054.55,0.0,1054.55,False,False,,1
-2025-03-02,2025-03,3,SPOT-Truck 0406,0406,Driver 991,Kenworth,Air Line,False,Red airline replacement,red airline replacement,23,3,1,562847,549250,2025-02-25,2025-03-03,62.53,0.0,62.53,False,False,,0
+2025-03-02,2025-03,3,SPOT-Truck 0406,0406,Driver 991,Kenworth,Air System,False,Red airline replacement,red airline replacement,23,3,1,562847,549250,2025-02-25,2025-03-03,62.53,0.0,62.53,False,False,,0
 2025-02-24,2025-02,2,SPOT-Truck 0182,0182,Driver 660,Volvo,Tires,True,"Computer Diagnostics (Speed Adjustment, Parameter Change, etc.)
 Regen
 Tire Balancing
@@ -2715,7 +2713,7 @@ CHECKED ALL TIRE PRESSURES AND ADDED AIR TO ALL TIRES
 SECURED FIRE EXTINGUISHER
 TRAILER ABS CORD REPAIR
 TOPPED OFF FLUIDS",truck inspection | repaired air dryer line | replaced power steering reservoir cap and cleaned reservoir | replace middle axle outside tire valve stem | checked all tire pressures and added air to all tires | secured fire extinguisher | trailer abs cord repair | topped off fluids,280,41,5,238354,220171,2025-03-11,2025-03-17,341.65,0.0,341.65,False,False,,0
-2025-03-17,2025-03,3,SPOT-Truck 0170,0170,Driver 389,Volvo,Air Line,False,"Blue airline was missing, replaced all 3 lines with gladhands","blue airline was missing, replaced all 3 lines with gladhands",61,10,1,206303,192317,2025-03-11,2025-03-17,462.98,0.0,462.98,False,False,,0
+2025-03-17,2025-03,3,SPOT-Truck 0170,0170,Driver 389,Volvo,Air System,False,"Blue airline was missing, replaced all 3 lines with gladhands","blue airline was missing, replaced all 3 lines with gladhands",61,10,1,206303,192317,2025-03-11,2025-03-17,462.98,0.0,462.98,False,False,,0
 2025-04-11,2025-04,4,SPOT-Truck 0223,0223,Driver 918,Kenworth,Fluids,False,Oil and coolant,oil and coolant,15,3,1,313025,302823,2025-04-08,2025-04-14,72.3,14.0,58.3,False,False,,0
 2025-04-10,2025-04,4,SPOT-Truck 0348,0348,Driver 492,Volvo,Suspension & Steering,True,3 axle alignment on the truck,3 axle alignment on the truck,29,6,1,225752,219788,2025-04-08,2025-04-14,262.74,0.0,262.74,False,False,,0
 2025-03-10,2025-03,3,SPOT-Truck 0526,0526,Driver 1025,Freightliner,Tires,False,Checking Balancing,checking balancing,18,2,1,55008,30062,2025-03-06,2025-03-10,54.13,0.0,54.13,False,False,,0
@@ -2931,7 +2929,7 @@ CHECKED ALL TIRE PRESSURES AND ADDED AIR TO ALL TIRES",truck inspection | gladha
 2025-03-20,2025-03,3,SPOT-Truck 0429,0429,Driver 1036,Kenworth,PM,True,Unstuck and greased the fifth wheel,unstuck and greased the fifth wheel,35,6,2,104842,84207,2025-03-18,2025-03-24,120.0,0.0,120.0,False,False,,0
 2025-03-20,2025-03,3,SPOT-Truck 0142,0142,Driver 844,Freightliner,Brakes,False,Replacing of brake chamber on truck,replacing of brake chamber on truck,35,6,1,308716,292187,2025-03-18,2025-03-24,269.39,0.0,269.39,False,False,,0
 2025-03-20,2025-03,3,SPOT-Truck 0406,0406,Driver 991,Kenworth,Radiator,False,"Towed to shop, radiator replaced","towed to shop, radiator replaced",32,5,2,562847,556832,2025-03-18,2025-03-24,6289.1,0.0,6289.1,True,False,,1
-2025-03-23,2025-03,3,SPOT-Truck 0294,0294,Driver 203,Kenworth,Air Line,False,Bad airline replaced,bad airline replaced,20,3,1,173564,152240,2025-03-18,2025-03-24,146.78,0.0,146.78,False,False,,0
+2025-03-23,2025-03,3,SPOT-Truck 0294,0294,Driver 203,Kenworth,Air System,False,Bad airline replaced,bad airline replaced,20,3,1,173564,152240,2025-03-18,2025-03-24,146.78,0.0,146.78,False,False,,0
 2025-03-21,2025-03,3,SPOT-Truck 0353,0353,Driver 959,Freightliner,Tires,False,Changed LRI Drive Tire,changed lri drive tire,22,4,1,284311,267856,2025-03-18,2025-03-24,471.37,0.0,471.37,False,False,,0
 2025-03-20,2025-03,3,SPOT-Truck 0380,0380,Driver 591,Peterbilt,PM,False,PM,pm,2,1,1,98391,81678,2025-03-18,2025-03-24,450.99,0.0,450.99,False,False,,0
 2025-03-21,2025-03,3,SPOT-Truck 0149,0149,Driver 90,Freightliner,Diagnostics,False,Truck diagnostics in shop for kingpins,truck diagnostics in shop for kingpins,38,6,2,264071,252872,2025-03-18,2025-03-24,103.09,0.0,103.09,False,False,,0
