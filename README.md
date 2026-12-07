@@ -6,6 +6,15 @@
 
 > Where is the company spending the most on maintenance, and which repair cases deserve closer attention?
 
+## Answer to the business question
+
+**Where is the company spending the most?** Tires (21.8%), PM (16.4%) and Engine & Transmission (14.6%) account for about 53% of the 1.34M$ spent. Spend is also concentrated in a few trucks: the top 3 (0138, 0254, 0134) each cost over 41K$.
+
+**Which repair cases deserve closer attention?**
+- 135 repairs (7.3% of all repairs) are statistical outliers and account for 39.9% of the spend. In Engine & Transmission and Radiator, about 76% and 80% of the category spend comes from outliers.
+- 23 of them are flagged for manual review because the amount looks high for the description (about 114K$ in total). They are listed in the dashboard page *Cases to Review*.
+- The classifier flags high-cost repairs (above 809.50$) and finds about 86% of them on unseen data, so it can be used to prioritize new repairs for review.
+
 ## What this project delivers
 
 - A cleaned repairs dataset (`Data Processed/repairs_clean.csv`)
