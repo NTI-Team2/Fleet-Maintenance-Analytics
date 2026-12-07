@@ -15,6 +15,16 @@
 - 23 of them are flagged for manual review because the amount looks high for the description (about 114K$ in total). They are listed in the dashboard page *Cases to Review*.
 - The classifier flags high-cost repairs (above 809.50$) and finds about 86% of them on unseen data, so it can be used to prioritize new repairs for review.
 
+## Recommended areas for further investigation
+
+A high-cost classification does not mean a repair was unnecessary. These are suggestions for review, not conclusions.
+
+1. **Engine & Transmission and Radiator:** 29 and 16 outlier repairs make up about 76% and 80% of their category spend (about 147K$ and 73K$). Check what drove these repairs (replacement vs repair, warranty, repeated failures).
+2. **Tires:** the largest category (21.8% of spend, about 291K$) with 26 outlier repairs. Check purchasing and tire replacement practices.
+3. **Top trucks (0138, 0254, 0134):** each cost over 41K$. Review their repair history and decide whether further repairs are justified.
+4. **The 23 flagged cases (about 114K$):** ask for itemized invoices where the description is vague (for example "truck repair") or too small for the amount (mudflap, mirror, fairing latches, windshield).
+5. **Invoice and data quality:** 585 repairs had no category and many descriptions are vague. Requiring a category and a clear description on each invoice would make future spend analysis easier.
+
 ## What this project delivers
 
 - A cleaned repairs dataset (`Data Processed/repairs_clean.csv`)
@@ -78,6 +88,8 @@ The notebooks use relative paths, so they should be run from the `Notebooks/` fo
 **Test result:** ROC AUC 0.81, accuracy 0.701. For high-cost repairs: precision 0.476, recall 0.863, F1 0.613 (a model that flags every repair gets an F1 of about 0.43). It finds about 88 of 102 high-cost repairs but also flags about 97 normal ones, which suits a "cases to review" use.
 
 **Main drivers:** repair category (Accident Damage, Batteries, Tires, Radiator, A/C, Windshield and Engine & Transmission raise the odds; Fluids, Body & Frame, Diagnostics and Sensors & Electrical lower them) and description length. Mileage and month have little effect.
+
+A high-cost label means "above the 75th percentile", not that the repair was unnecessary.
 
 ## Dashboard
 
