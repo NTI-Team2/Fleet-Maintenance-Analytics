@@ -54,25 +54,28 @@ The notebooks use relative paths, so they should be run from the `Notebooks/` fo
 ## Model
 
 - **Task:** classify a repair as high-cost or lower-cost.
-- **Split:** time-based 60 / 20 / 20 (train 1,110, validation 370, test 371). The threshold (769.23$) is computed from the training set only.
+- **Split:** time-based 60 / 20 / 20 (train 1,110, validation 370, test 371). The target is the `high_cost` column (809.50$), the same definition used in the dataset and the dashboard.
 - **Features:** `repair_category`, `make`, `odometer`, `word_count`, `job_types_count`, `month` (cyclic encoding).
 - **Models compared** (time-series cross-validation, `class_weight="balanced"`): Logistic Regression, Decision Tree, Random Forest.
 
 | Model | CV F1 | Validation F1 | Validation ROC AUC |
 |---|---|---|---|
-| Logistic Regression | 0.464 | 0.674 | 0.874 |
-| Random Forest | 0.551 | 0.657 | 0.862 |
-| Decision Tree | 0.493 | 0.567 | 0.820 |
+| Logistic Regression | 0.476 | 0.669 | 0.863 |
+| Random Forest | 0.525 | 0.642 | 0.876 |
+| Decision Tree | 0.501 | 0.497 | 0.780 |
 
-**Chosen model:** Logistic Regression (best validation F1 and AUC, easy to explain).
+**Chosen model:** Logistic Regression (best validation F1, easy to explain). The Random Forest has a slightly higher AUC on validation, but the difference is small.
 
-**Test result:** ROC AUC 0.805, accuracy 0.706. For high-cost repairs: precision 0.500, recall 0.862, F1 0.633 (a model that flags every repair gets an F1 of about 0.455). It finds 94 of 109 high-cost repairs but also flags 94 normal ones, which suits a "cases to review" use.
+**Test result:** ROC AUC 0.81, accuracy 0.701. For high-cost repairs: precision 0.476, recall 0.863, F1 0.613 (a model that flags every repair gets an F1 of about 0.43). It finds about 88 of 102 high-cost repairs but also flags about 97 normal ones, which suits a "cases to review" use.
 
-**Main drivers:** repair category (Accident Damage, Batteries, Tires, A/C, Radiator, Windshield and Engine & Transmission raise the odds; Fluids, Diagnostics and Suspension & Steering lower them) and description length.
+**Main drivers:** repair category (Accident Damage, Batteries, Tires, Radiator, A/C, Windshield and Engine & Transmission raise the odds; Fluids, Body & Frame, Diagnostics and Sensors & Electrical lower them) and description length. Mileage and month have little effect.
 
 ## Dashboard
 
-`Dashboard/` holds the Power BI report. Page 1, *Spend Overview*, shows total repairs, total spend, median and average cost, the high-cost share, a Pareto of spend by category, the top 10 trucks, the monthly trend and spend by make, with slicers for make, category, cost tier and period.
+`Dashboard/` holds the Power BI report with two pages:
+
+- **Spend Overview:** total repairs, total spend, median and average cost, the high-cost share, a Pareto of spend by category, the top 10 trucks, the monthly trend and spend by make, with slicers for make, category, cost tier and period.
+- **Cases to Review:** the 23 repairs flagged in `needs_review`, sorted by amount, with the review reason and the description.
 
 ## Project structure
 
@@ -89,8 +92,7 @@ Fleet-Maintenance-Analytics/
 
 ## Limitations and open points
 
-- The high-cost share rises over time (25% train, 27% validation, 29% test), so performance drops on the newest data.
-- The model uses a training-set threshold (769.23$) while the dataset and dashboard use the full-data threshold (809.50$). The team should agree on one definition.
+- The high-cost share rises over time (about 24% train, 25% validation, 27.5% test), so performance drops on the newest data.
 - Keyword-based categories are approximate: a multi-job invoice gets one category, and a few source categories look wrong (for example mudflap or bumper repairs filed under Tires).
 - Coefficients for very small categories (Accident Damage, Body & Frame, Regen) are unstable.
 - May 2024 and May 2025 are partial months.
